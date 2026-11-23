@@ -1,0 +1,29 @@
+Copyright (c) 2026 Chickinfry. All rights reserved.
+
+This notice applies to the Chickinfry command line interface binary
+("chik") as distributed in binary form (the "Binary").
+
+1. License to use the Binary. Use of the Binary is licensed, not sold.
+   Your right to install and use the Binary is governed exclusively by
+   the terms of service at https://chickinfry.com/terms. If you cannot
+   access the terms of service, do not use the Binary and contact
+   legal@chickinfry.com.
+
+2. Reservation of rights. Chickinfry reserves all rights not expressly
+   granted in the terms of service. No license or right is granted under
+   this notice to the source code of the Binary, the Chickinfry service,
+   or any Chickinfry name or trademark.
+
+3. Code templates in generated files. Templates that the Binary writes
+   into project files you generate are offered under the Apache License,
+   Version 2.0. The full text is distributed with the Binary as
+   LICENSES/Apache-2.0.txt and is also available at
+   https://www.apache.org/licenses/LICENSE-2.0. Your generated project
+   files belong to you, subject to the terms of service.
+
+4. Third-party components. The Binary incorporates third-party software.
+   The applicable notices and license terms for those components are in
+   THIRD_PARTY_NOTICES.txt distributed with the Binary and are provided
+   for informational purposes under the licenses listed there.
+
+Contact regarding this notice: legal@chickinfry.com
